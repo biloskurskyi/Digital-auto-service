@@ -1,5 +1,5 @@
-Django==5.2.16
+Django==5.2.20
 django-environ==0.14.0
-djangorestframework==3.17.1
+djangorestframework==3.18.2
 psycopg[binary]==3.3.4
 xhtml2pdf==0.2.17
